@@ -1,23 +1,25 @@
-# Foundry Local Test
+<!-- jr-brand:start -->
+<div align="center">
+  <a href="https://jannikreinhard.com/">
+    <img src="https://raw.githubusercontent.com/JayRHa/.github/main/assets/readme/tool.svg" alt="Jannik Reinhard — AI, Cloud and Endpoint Management" width="100%">
+  </a>
+  <h1>Microsoft Foundry Local Test</h1>
+  <p><strong>Web chat test app for a locally-running Foundry Local model (FastAPI streaming + vanilla JS UI)</strong></p>
+  <p>
+  <a href="https://jannikreinhard.com/"><img src="https://img.shields.io/badge/Website-0A5FC0?style=flat-square&amp;logo=wordpress&amp;logoColor=white" alt="Website"></a>
+  <a href="https://github.com/JayRHa"><img src="https://img.shields.io/badge/GitHub-081427?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/jannik-r/"><img src="https://img.shields.io/badge/LinkedIn-0795FF?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+  <a href="https://x.com/jannik_reinhard"><img src="https://img.shields.io/badge/X-081427?style=flat-square&amp;logo=x&amp;logoColor=white" alt="X"></a>
+  <a href="https://www.youtube.com/@ModernDevMgmt/featured"><img src="https://img.shields.io/badge/YouTube-0A5FC0?style=flat-square&amp;logo=youtube&amp;logoColor=white" alt="YouTube"></a>
+</p>
+  <p><sub>Tool · App · CLI · HTML · Practical by design</sub></p>
+</div>
+<!-- jr-brand:end -->
+
+## Overview
 
 Web chat test app for a locally-running Foundry Local model — FastAPI streaming backend with a vanilla JS chat UI.
 
-Run. Stream. Iterate.
-
-[![GitHub stars](https://img.shields.io/github/stars/JayRHa/foundry-local-test?style=for-the-badge&logo=github&color=f4c542)](https://github.com/JayRHa/foundry-local-test/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/JayRHa/foundry-local-test?style=for-the-badge&logo=github&color=4078c0)](https://github.com/JayRHa/foundry-local-test/network/members)
-[![GitHub issues](https://img.shields.io/github/issues/JayRHa/foundry-local-test?style=for-the-badge&logo=github&color=d73a4a)](https://github.com/JayRHa/foundry-local-test/issues)
-[![Contributors](https://img.shields.io/github/contributors/JayRHa/foundry-local-test?style=for-the-badge&logo=github&color=28a745)](https://github.com/JayRHa/foundry-local-test/graphs/contributors)
-
-Foundry Local | FastAPI | OpenAI-compatible | Streaming Chat UI
-
-<p>
-  <a href="https://jannikreinhard.com/">Blog</a> ·
-  <a href="https://www.linkedin.com/in/jannik-r/">LinkedIn</a> ·
-  <a href="https://x.com/jannik_reinhard">X</a>
-</p>
-
-## What is this?
 
 Foundry Local Test is a small web app for poking at a model running locally through [Foundry Local](https://github.com/microsoft/Foundry-Local). It auto-discovers the OpenAI-compatible endpoint from `foundry service status`, picks a CPU build of the configured model (`qwen2.5-0.5b` by default), and serves a single-page chat UI on top of a streaming FastAPI backend.
 
@@ -37,7 +39,7 @@ flowchart LR
     Stream --> User
 ```
 
-## Quick Start
+## Quickstart
 
 ```bash
 git clone https://github.com/JayRHa/foundry-local-test.git
@@ -82,3 +84,19 @@ Edit the constants at the top of `app.py`:
 | `MODEL_FILTER` | `"qwen2.5-0.5b"` | Only match models whose id contains this string. |
 
 To test another model, run it via `foundry model run <alias>` and update `MODEL_FILTER` accordingly.
+
+## License
+
+This project is available under the terms in [LICENSE](LICENSE).
+
+<!-- jr-brand-footer:start -->
+
+---
+
+<div align="center">
+  <p><sub>Built and maintained by <a href="https://jannikreinhard.com/">Jannik Reinhard</a> · Microsoft MVP for Security and AI Platform.</sub></p>
+  <p><a href="https://www.buymeacoffee.com/jannikreinf">Support the open-source work</a></p>
+  <p><strong>Stay healthy, Cheers Jannik</strong></p>
+</div>
+
+<!-- jr-brand-footer:end -->
